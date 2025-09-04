@@ -130,3 +130,11 @@ dmypy.json
 # Pyre type checker
 .pyre/
 .DS_Store
+
+# Claude Code settings
+.claude/*
+
+# Additional testing artifacts
+*traj_vis/
+*.npz
+*.npy
